@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 from io import BytesIO
-from xml.sax.saxutils import escape
+from html import escape
 from zipfile import ZipFile, ZIP_DEFLATED
 from qgis.PyQt.QtCore import QBuffer, QIODevice, QRect, Qt
 from qgis.PyQt.QtGui import QColor, QFont, QPainter, QPdfWriter, QPageSize
@@ -95,7 +95,7 @@ def xlsx(headers, rows, crs, precision):
                 raise ValueError('Excel: 1,048,575 rows maximum')
             if n==2:
                 sheet.append('<row r="1" ht="24" customHeight="1">'+''.join(
-                    f'<c r="{c}1" s="1" t="inlineStr"><is><t>{escape(v)}</t></is></c>' for c,v in zip('ABCD',headers))+'</row>')
+                    f'<c r="{c}1" s="1" t="inlineStr"><is><t>{escape(v, quote=False)}</t></is></c>' for c,v in zip('ABCD',headers))+'</row>')
             sheet.append(f'<row r="{n}">')
             for c,v,s in zip('ABCD',row,[0,2,2,3]):
                 if v:
