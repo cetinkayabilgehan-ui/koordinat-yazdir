@@ -1,0 +1,19 @@
+[general]
+name=Koordinat Yazdır
+qgisMinimumVersion=3.44
+qgisMaximumVersion=3.99
+version=1.1.2
+author=Bilgehan Çetinkaya
+email=cetinkayabilgehan@gmail.com
+description=List every vertex of selected lines and polygons and export coordinates and segment lengths to PDF, Excel or CSV.
+about=Preview all vertices in a four-column table. Choose the output CRS and file type in one dialog. Create labeled points using four white-filled marker styles. Multipart boundaries and holes are measured separately.
+homepage=https://github.com/cetinkayabilgehan-ui/koordinat-yazdir
+repository=https://github.com/cetinkayabilgehan-ui/koordinat-yazdir
+tracker=https://github.com/cetinkayabilgehan-ui/koordinat-yazdir/issues
+category=Vector
+tags=vertices,coordinates,pdf,excel,csv,polygon,geometry
+icon=icon.svg
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+changelog=1.1.2 - New scalable map pin and XY table icon.

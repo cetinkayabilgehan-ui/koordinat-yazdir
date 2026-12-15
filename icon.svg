@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+<defs>
+ <linearGradient id="sea" x1="0" y1="0" x2="0.68" y2="1">
+  <stop stop-color="#08628a"/><stop offset="0.55" stop-color="#083663"/><stop offset="1" stop-color="#081835"/>
+ </linearGradient>
+ <linearGradient id="pin" x1="0" y1="0" x2="0.32" y2="1">
+  <stop stop-color="#ffdf58"/><stop offset="0.5" stop-color="#ff9823"/><stop offset="1" stop-color="#ff5431"/>
+ </linearGradient>
+ <linearGradient id="table" x1="0" y1="0" x2="0.15" y2="1">
+  <stop stop-color="#70ffe7"/><stop offset="1" stop-color="#00c8c9"/>
+ </linearGradient>
+</defs>
+<rect x="1" y="1" width="126" height="126" rx="29" fill="url(#sea)"/>
+<path d="M12 86L84 5M27 116L113 23M69 125L124 65M3 39L91 123M5 86L38 119M46 2L125 77" fill="none" stroke="#53d9fb" stroke-opacity=".13" stroke-width="2"/>
+<rect x="49" y="24" width="68" height="88" rx="11" fill="#03172c" fill-opacity=".65"/>
+<rect x="49" y="19" width="68" height="88" rx="11" fill="url(#table)"/>
+<path d="M49 53H117V96Q117 107 106 107H60Q49 107 49 96Z" fill="#effaff"/>
+<g stroke="#082841" stroke-width="6" stroke-linecap="round" fill="none">
+<path d="M69 29L80 44M80 29L69 44M94 29L100 37L106 29M100 37V44"/>
+</g>
+<g stroke="#0d5274" stroke-width="7" stroke-linecap="round">
+<path d="M67 65H76M92 65H105M64 80H76M92 80H105M61 95H76M92 95H105"/>
+</g>
+<ellipse cx="34" cy="102" rx="19" ry="6" fill="#2bedd6"/>
+<path d="M34 101C29 93 5 69 5 51A29 29 0 1 1 63 51C63 69 39 93 34 101Z" fill="url(#pin)" stroke="#082b4c" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="34" cy="51" r="16" fill="#092c4a"/>
+<circle cx="34" cy="51" r="8" fill="#fff"/>
+</svg>
