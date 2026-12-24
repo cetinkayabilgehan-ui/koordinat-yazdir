@@ -2,11 +2,25 @@
 name=Koordinat Yazdır
 qgisMinimumVersion=3.44
 qgisMaximumVersion=3.99
-version=1.1.4
+version=1.1.5
 author=Bilgehan Çetinkaya
 email=cetinkayabilgehan@gmail.com
 description=List every vertex of selected lines and polygons and export coordinates and segment lengths to PDF, Excel or CSV.
-about=Preview all vertices in a four-column table. Choose the output CRS and file type in one dialog. Create labeled points using four white-filled marker styles. Multipart boundaries and holes are measured separately.
+about=Koordinat Yazdır ("Print Coordinates") turns the selected line and polygon features into a clean, numbered coordinate table, ready to print or share.
+
+    Key features
+    • Lists every vertex with its number, X, Y and the distance in metres to the next vertex.
+    • Works on one or several selected features at once; multipart boundaries and holes are measured separately.
+    • Exports to PDF, Excel (.xlsx) or CSV, with the output coordinate system and file type chosen in one dialog.
+    • Adds matching numbered points to the map as a temporary layer, in four white-filled marker styles: circle, square, diamond or triangle.
+    • Copies the whole table to the clipboard.
+    • Projected systems use grid distances and three decimals; geographic systems use ellipsoidal distances and seven decimals.
+
+    How to use: select features on the active line or polygon layer, click the toolbar icon, review the table, then press Export.
+
+    The interface is in Turkish or English, following the QGIS language. Everything runs locally and no extra packages are needed.
+
+    Türkçe: Seçtiğiniz çizgi ve alanların köşe noktalarını numaralı bir tabloda koordinatları ve kenar uzunluklarıyla listeler. Tabloyu istediğiniz koordinat sisteminde PDF, Excel veya CSV olarak kaydedebilir, köşeleri numaralı nokta olarak haritaya ekleyebilirsiniz.
 homepage=https://github.com/cetinkayabilgehan-ui/koordinat-yazdir
 repository=https://github.com/cetinkayabilgehan-ui/koordinat-yazdir
 tracker=https://github.com/cetinkayabilgehan-ui/koordinat-yazdir/issues
@@ -17,6 +31,7 @@ experimental=False
 deprecated=False
 hasProcessingProvider=no
 changelog=
+    1.1.5 - Detailed plugin description.
     1.1.4 - New icon: XY table and a parcel with marked vertices.
     1.1.3 - Replace the XML escape import flagged by the security scan.
     1.1.2 - New scalable map pin and XY table icon.
