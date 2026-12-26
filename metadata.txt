@@ -2,7 +2,7 @@
 name=Koordinat Yazdır
 qgisMinimumVersion=3.44
 qgisMaximumVersion=3.99
-version=1.1.10
+version=1.1.11
 author=Bilgehan Çetinkaya
 email=cetinkayabilgehan@gmail.com
 description=List every vertex of selected lines and polygons and export coordinates and segment lengths to PDF, Excel or CSV.
@@ -31,6 +31,7 @@ experimental=False
 deprecated=False
 hasProcessingProvider=no
 changelog=
+    1.1.11 - Icon update: bolder black arrow with a white outline.
     1.1.10 - New icon: an arrow from a parcel vertex to an XY coordinate table on a parchment map.
     1.1.9 - New icon: map tile with XY, a parcel with marked vertices, a map pin and a table.
     1.1.8 - New icon: parcel with marked vertices between X and Y axes.
